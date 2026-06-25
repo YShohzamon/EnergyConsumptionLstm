@@ -1,0 +1,7 @@
+torch==2.0.1
+numpy
+pandas
+matplotlib
+scikit-learn
+statsmodels
+nbformat
